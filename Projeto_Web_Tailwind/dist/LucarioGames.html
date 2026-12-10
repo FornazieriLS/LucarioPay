@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minha Carteira | Lucario Games</title>
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/styles2.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Lora:ital,wght@0,400..700;1,400..700&family=Oswald&family=Playwrite+AU+SA+Guides&family=Yarndings+20+Charted&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+
+    <header class="cabecalho">
+
+        <div class="container mx-auto px-4 py-5 flex flex-wrap items-center justify-between gap-4">
+            <div class="logo">
+                <h1>Lucario<span>Pay</span></h1>
+            </div>
+
+            <nav aria-label="Menu principal">
+                <ul class="flex flex-wrap gap-6">
+
+                    <li><a href="#">Loja</a></li>
+                    <li><a href="#">Biblioteca</a></li>
+                    <li><a href="#" >Carteira</a></li>
+
+                </ul>
+            </nav>
+
+            <div class="perfil">
+                <a href="https://campo-minado.com/"target="_blank">Minha conta</a>
+            </div>
+
+        </div>
+
+    </header>
+    <main id="carteira" class="container mx-auto px-4 py-8">
+
+        <section class="mb-8">
+            <h2 class="titulo-pagina">Minha Carteira</h2>
+            <p class="subtitulo">
+                Gerencie seu saldo e acompanhe suas transações.
+            </p>
+        </section>
+        <section class="card-saldo p-6 rounded-xl mb-8">
+
+            <p>Saldo disponível</p>
+            <h2 class="valor-saldo">R$ 250,00 </h2>
+            <div class="flex flex-col sm:flex-row gap-4 mt-6">
+                <button type="button" class="botao-principal">+ Adicionar saldo</button>
+                <a href="#historico" class="botao-secundario">Histórico de transações</a>
+            </div>
+            <div class="hero">
+                <a href="./Images/Fundo Neon Futurista em Roxo e Azul.png"></a>
+            </div>
+        </section>
+
+        <section class="mb-8">
+            <h2 class="titulo-secao">Resumo financeiro</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+               
+                <article class="card-resumo p-6 rounded-xl">
+                    <p>Total adicionado</p>
+                    <h3 class="valor-positivo">R$ 400,00</h3>
+                    <span>Recargas realizadas</span>
+                </article>
+
+                <article class="card-resumo p-6 rounded-xl">
+                    <p>Total em compras</p>
+                    <h3 class="valor-negativo">R$ 150,00</h3>
+                    <span>Compras de jogos digitais</span>
+                </article>
+            </div>
+        </section>
+
+        
+        <section id="historico" class="card-historico">
+            <h2 class="titulo-secao2">Últimas transações</h2>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr>
+                            <th>Descrição</th>
+                            <th>Data</th>
+                            <th>Valor</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Recarga via PIX</td>
+                            <td>30/11/2026</td>
+                            <td class="valor-positivo">+ R$ 100,00</td>
+                            <td>
+                                <span class="status-concluido">Concluído</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Compra de jogo</td>
+                            <td>28/11/2026</td>
+                            <td class="valor-negativo">- R$ 89,90</td>
+                            <td>
+                                <span class="status-concluido">Concluído</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Compra de jogo</td>
+                            <td>25/11/2026</td>
+                            <td class="valor-negativo">- R$ 60,10</td>
+                            <td>
+                                <span class="status-concluido">Concluído</span>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Recarga via PIX</td>
+                            <td>20/11/2026</td>
+                            <td class="valor-positivo">+ R$ 300,00</td>
+                            <td>
+                                <span class="status-concluido">Concluído</span>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="rodape text-center">
+
+        <p>
+            &copy; 2026 LucarioPay.
+            Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
